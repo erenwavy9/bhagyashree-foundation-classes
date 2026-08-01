@@ -1,0 +1,19 @@
+{
+  "name": "bhagyashree-foundation-classes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bhagyashree Foundation Classes website with admin panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "mongodb": "^6.21.0"
+  }
+}
