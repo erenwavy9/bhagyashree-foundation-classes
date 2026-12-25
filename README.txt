@@ -1,137 +1,95 @@
-BHAGYASHREE FOUNDATION CLASSES — WEBSITE + ADMIN PANEL
+Bhagyashree Foundation Classes
 
-WHAT IS INCLUDED
-- Responsive website for PC, tablet and phone
-- Live IST clock and configurable batch timing
-- Fees for Classes 8th, 9th, 10th and 11th
-- Notice board
-- Board / annual result cards
-- Class-test result cards
-- Demo-class and admission WhatsApp forms
-- Admin panel with password login
-- JSON backup/import
-- Server-backed saving to data/site-data.json
+A modern, responsive educational website designed to provide students and parents with easy access to academic information, class schedules, notices, results, and admission updates.
 
-HOW TO RUN ON WINDOWS
-1. Install Node.js if it is not already installed.
-2. Extract the ZIP.
-3. Double-click start-windows.bat.
-4. Website opens at: http://localhost:3000
-5. Admin panel: http://localhost:3000/admin
-6. Keep the black server window open.
+About the Project
 
-HOW TO RUN ON MAC / LINUX
-1. Open Terminal inside this folder.
-2. Run: ./start-mac-linux.sh
-3. Open http://localhost:3000
-4. Admin panel: http://localhost:3000/admin
+Bhagyashree Foundation Classes is an educational platform built to make important academic information accessible through a clean, user-friendly interface.
 
-ADMIN PANEL
-Use the password requested by the owner. From the dashboard you can change:
-- Institute details, phone, WhatsApp and address
-- Daily start/end timing
-- Admissions open/closed
-- Class fees
-- Notice-board items
-- Verified board results with subject-wise marks
-- Class-test results
+The website is designed for students, parents, and visitors, with a responsive experience across desktop, tablet, and mobile devices.
 
-IMPORTANT
-Opening index.html directly will show the website, but real admin saving needs server.js to be running.
-For a public online website, deploy the complete folder to a Node.js host with persistent storage. Hosts that erase local files after restart may also erase data/site-data.json.
+Features
 
-PASSWORD SECURITY
-For deployment, you can set an ADMIN_PASSWORD environment variable to replace the built-in initial password without editing the code.
+* Fully responsive design for all devices
+* Live Indian Standard Time clock
+* Class-wise schedules and admission availability
+* Academic fee information
+* Dynamic notice board
+* Board examination and annual results
+* Class test results
+* Student and parent feedback section
+* Online admission and demo-class enquiry forms
+* Interactive animations and modern UI
+* Dynamic content management
+* Data backup and restore support
+* Progressive Web App support
 
-BACKUP
-Use Admin Panel > Backup & Reset > Download Backup regularly.
+Classes Available
 
+* Class 8
+* Class 9
+* Class 10
+* Class 11
 
-ADMIN ACCESS UPDATE
-- A very small “Rahul” link appears below the footer copyright.
-- Tap “Rahul” to open admin.html.
-- The password works both in the preview link and when the Node server is running.
-- Preview-link changes are stored in that browser using localStorage.
-- Server-hosted changes are stored in data/site-data.json and are visible to all visitors.
-- The login includes Show/Hide password and a clear wrong-password message.
+Technology
 
+* HTML
+* CSS
+* JavaScript
+* Node.js
+* JSON-based data storage
 
-LATEST ADMIN UPDATE
-- Separate timing and admission switch for every class
-- Save/Cancel popup appears only after edits
+Getting Started
 
-- Footer admin link changed to animated 'Made By Aryan Raj' developer credit.
+Prerequisites
 
-- Removed developer-credit box/cursor; letters now fall from top one by one.
+* Node.js installed on your computer
+* A copy of this repository
 
-- Hero admissions badge now lists only classes whose admin switch is ON.
-- Returning from Admin Panel refreshes the website admission status automatically.
+Run on Windows
 
-- Learning Journey cards now grow, lift and glow when hovered with a mouse.
+1. Download or clone the repository.
+2. Open the project folder.
+3. Run start-windows.bat.
+4. Open your browser and visit:
+    http://localhost:3000
 
+Run on macOS or Linux
 
-NPM START FIX
-package.json has been added.
-Open a terminal in this folder and run: npm start
-No npm install is required because the server uses only built-in Node.js modules.
-You can also double-click start-windows.bat.
+1. Open Terminal inside the project folder.
+2. Run:
+    ./start-mac-linux.sh
+3. Open:
+    http://localhost:3000
 
-- Admission OFF no longer dims or marks the class timing as Closed. Timing remains visible; only admission availability changes.
+Start Using npm
 
-- Added a subtle repeating glitch animation to the class-wise main timing and live IST digital clock.
+You can also start the application using:
 
-- Added an automatic subtle RGB glitch animation to the main timing heading and live clock.
+npm start
 
-- Removed the timing glitch animation and restored the clean timing design.
+Project Structure
 
-- Added a clean flip-number animation to the live clock.
-- Added a subtle periodic golden shine across the main timing heading.
+The project includes the main website, administrative interface, server-side functionality, and data storage system.
 
-- Replaced the flip clock with a clean digital time.
-- Live Batch Status now shows separate cards for Classes 8th, 9th, 10th and 11th.
-- Removed the current IST time from the status progress area.
-- When no class is running, the top status shows the full daily time window.
+Deployment
 
+The application can be deployed to a Node.js hosting platform.
 
-ADVANCED EXPERIENCE PACK
-- Animated BFC loading screen
-- Active sticky navigation
-- Admin-managed parent/student review slider
-- Class/year/type/search results filters
-- Latest notice ticker
-- Desktop cursor glow and mobile touch ripple
-- Dynamic timetable image download/share
-- Installable PWA with manifest and service worker
-- Scroll progress bar
-- Back-to-top button
+For reliable data storage, use a hosting service that supports persistent storage or configure an appropriate external database.
 
+Contributing
 
-CLEAN ADVANCED UPDATE
-- Removed the extra advanced-pack features.
-- Kept the animated welcome screen.
-- Kept the Latest updates ticker.
-- Rebuilt Feedback as a premium centered carousel with verified badges, stars, swipe and auto-slide.
+Contributions, suggestions, and improvements are welcome.
 
+If you find a bug or have an idea for improvement, feel free to open an issue or submit a pull request.
 
-CAR INTRO + NOTICE UPDATE
-- Latest ticker label changed to Notice.
-- Notice ticker now shows the saved notice title and full notice text.
-- Welcome screen begins with a fast animated car carrying the institute name.
-- Original car engine/whoosh sound added with mobile autoplay fallback.
-- The advanced BFC reveal appears after the car passes.
+License
 
-- Removed the complete opening Bhagyashree Foundation Classes welcome/car intro.
-- Notice ticker and advanced Feedback section remain unchanged.
+Please refer to the repository’s license file for usage and distribution terms.
 
-- Fixed Notice ticker movement on wide PC screens.
-- Removed old sample notices; empty state now shows 'No new notice'.
-- Added migration so old browser-preview sample notices are cleared automatically.
+⸻
 
+Bhagyashree Foundation Classes
 
-PARENT REVIEW SYSTEM
-- Parents submit Parent Name, Student Name, Class, review and 1-5 star rating from the website.
-- Maximum two submissions per browser/device; second submission requires confirmation.
-- Duplicate student names are blocked.
-- Human check, honeypot and short rate limit reduce automated spam.
-- Reviews remain pending until approved in Admin Panel.
-- Admin can approve, reject or delete a submission record; manual Add Review was removed.
+Learning Today, Leading Tomorrow.
